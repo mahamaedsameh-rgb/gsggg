@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>ELKING STORE | Basic Hoodies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="intro" id="intro" aria-label="ELKING STORE intro">
+    <div class="intro-mark"><span class="intro-line"></span><div>ELKING <b>STORE</b></div><span class="intro-sub">BASIC HOODIES · EST. 2026</span></div>
+    <div class="intro-progress"><i></i></div>
+  </div>
+
+  <div class="site-shell" id="siteShell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="ELKING STORE"><span class="brand-symbol">E</span><span>ELKING <b>STORE</b></span></a>
+      <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <button class="nav-link active" data-target="home">الرئيسية</button>
+        <button class="nav-link" data-target="collection">الكولكشن</button>
+        <button class="nav-link" data-target="sizes">المقاسات</button>
+        <button class="nav-link" data-target="order">اطلب الآن</button>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة"><span></span><span></span></button>
+    </header>
+
+    <main>
+      <section class="page active" id="home">
+        <div class="hero">
+          <div class="hero-copy reveal">
+            <span class="eyebrow"><i></i> THE BASIC COLLECTION / 01</span>
+            <h1>بساطة<br><em>تِعمل فرق.</em></h1>
+            <p>هودي بيزيك بتفاصيل نظيفة، قصة واسعة وراحة تليق بكل يوم. اختار لونك وخليك على طبيعتك.</p>
+            <div class="hero-actions">
+              <button class="btn btn-dark" data-go="collection">اكتشف الكولكشن <span>↙</span></button>
+              <span class="hero-note">4 COLORS · ONE STANDARD</span>
+            </div>
+          </div>
+          <div class="hero-art reveal delay-2">
+            <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+            <div class="hero-stamp">ELKING<br><b>ESSENTIALS</b><small>MADE TO WEAR</small></div>
+            <img src="assets/hoodie-black.jpeg" alt="هودي أسود بيزيك" class="hero-hoodie">
+            <span class="vertical-label">EVERYDAY UNIFORM — 2026</span>
+          </div>
+          <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 04</span></div>
+        </div>
+      </section>
+
+      <section class="page" id="collection">
+        <div class="section-heading reveal">
+          <span class="eyebrow"><i></i> THE COLLECTION</span>
+          <h2>اختار <em>اللون.</em></h2>
+          <p>أربع درجات أساسية، نفس الإحساس المختلف.</p>
+        </div>
+        <div class="collection-stage">
+          <div class="hanging-rail"><span></span><span></span><span></span><span></span></div>
+          <div class="product-grid" id="productGrid">
+            <button class="product-card" data-color="white" aria-label="هودي أبيض">
+              <span class="hanger"></span><span class="product-number">01</span>
+              <img src="assets/hoodie-white.jpeg" alt="هودي أبيض">
+              <span class="product-info"><b>WHITE</b><small>اللون الأبيض</small><i>+</i></span>
+            </button>
+            <button class="product-card" data-color="gray" aria-label="هودي رمادي">
+              <span class="hanger"></span><span class="product-number">02</span>
+              <img src="assets/hoodie-gray.jpeg" alt="هودي رمادي">
+              <span class="product-info"><b>CHARCOAL</b><small>اللون الرمادي</small><i>+</i></span>
+            </button>
+            <button class="product-card" data-color="burgundy" aria-label="هودي برجندي">
+              <span class="hanger"></span><span class="product-number">03</span>
+              <img src="assets/hoodie-burgundy.jpeg" alt="هودي برجندي">
+              <span class="product-info"><b>BURGUNDY</b><small>اللون البرجندي</small><i>+</i></span>
+            </button>
+            <button class="product-card" data-color="black" aria-label="هودي أسود">
+              <span class="hanger"></span><span class="product-number">04</span>
+              <img src="assets/hoodie-black.jpeg" alt="هودي أسود">
+              <span class="product-info"><b>BLACK</b><small>اللون الأسود</small><i>+</i></span>
+            </button>
+          </div>
+        </div>
+        <div class="collection-foot"><span>01 — 04 / BASIC HOODIES</span><span>اضغط على أي هودي لمعاينته</span></div>
+      </section>
+
+      <section class="page" id="sizes">
+        <div class="section-heading reveal">
+          <span class="eyebrow"><i></i> FIND YOUR FIT</span>
+          <h2>مقاسك، <em>براحتك.</em></h2>
+          <p>اختار اللون والمقاس المناسب قبل ما تكمل طلبك.</p>
+        </div>
+        <div class="fit-layout">
+          <div class="fit-preview reveal">
+            <div class="preview-glow"></div>
+            <img id="fitImage" src="assets/hoodie-black.jpeg" alt="معاينة الهودي">
+            <span class="preview-caption">ELKING / BASIC HOODIE</span>
+          </div>
+          <div class="fit-controls reveal delay-1">
+            <div class="control-block">
+              <div class="control-title"><span>01</span><b>اختار اللون</b></div>
+              <div class="swatches">
+                <button class="swatch selected" data-color="black" aria-label="أسود" title="أسود"><i class="black"></i><small>أسود</small></button>
+                <button class="swatch" data-color="white" aria-label="أبيض" title="أبيض"><i class="white"></i><small>أبيض</small></button>
+                <button class="swatch" data-color="gray" aria-label="رمادي" title="رمادي"><i class="gray"></i><small>رمادي</small></button>
+                <button class="swatch" data-color="burgundy" aria-label="برجندي" title="برجندي"><i class="burgundy"></i><small>برجندي</small></button>
+              </div>
+            </div>
+            <div class="control-block">
+              <div class="control-title"><span>02</span><b>اختار المقاس</b></div>
+              <div class="sizes">
+                <button class="size-btn" data-size="M">M</button>
+                <button class="size-btn selected" data-size="L">L</button>
+                <button class="size-btn" data-size="XL">XL</button>
+              </div>
+              <p class="fit-hint">لو بتحب اللوك الواسع، اختار مقاس أكبر.</p>
+            </div>
+            <div class="selection-summary"><span>اختيارك الحالي</span><strong id="selectionText">أسود / L</strong></div>
+            <button class="btn btn-dark full-btn" id="continueOrder">كمّل طلبك <span>↙</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="order">
+        <div class="section-heading reveal">
+          <span class="eyebrow"><i></i> MAKE IT YOURS</span>
+          <h2>جاهز <em>تطلب؟</em></h2>
+          <p>سيب بياناتك وهنجهزلك الأوردر.</p>
+        </div>
+        <div class="order-layout">
+          <div class="order-card reveal">
+            <div class="order-card-top"><span>YOUR SELECTION</span><span>ELKING / 001</span></div>
+            <div class="order-product">
+              <img id="orderImage" src="assets/hoodie-black.jpeg" alt="الهودي المختار">
+              <div><b>BASIC HOODIE</b><span id="orderColor">BLACK</span><small id="orderSize">SIZE / L</small></div>
+            </div>
+            <div class="order-divider"></div>
+            <div class="order-card-bottom"><span>ELKING STORE</span><b>MADE FOR EVERY DAY.</b></div>
+          </div>
+          <form class="order-form reveal delay-1" id="orderForm">
+            <label>الاسم بالكامل<input type="text" id="customerName" placeholder="اكتب اسمك" required></label>
+            <label>رقم الموبايل<input type="tel" id="customerPhone" placeholder="01xxxxxxxxx" required pattern="[0-9+\\s-]{8,15}"></label>
+            <label>العنوان بالتفصيل<textarea id="customerAddress" placeholder="المحافظة، المنطقة، الشارع، رقم العمارة..." required rows="3"></textarea></label>
+            <label>ملاحظات إضافية <small>(اختياري)</small><textarea id="customerNotes" placeholder="أي تفاصيل تحب تضيفها" rows="2"></textarea></label>
+            <button class="btn btn-dark full-btn" type="submit">تأكيد الأوردر <span>↙</span></button>
+            <p class="form-note">بالضغط على تأكيد، هيتجهز ملخص طلبك للإرسال.</p>
+            <div class="form-feedback" id="formFeedback" role="status"></div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer><a class="footer-brand" href="#home">ELKING <b>STORE</b></a><span>BASIC IS NEVER BORING.</span><span>© 2026 ELKING STORE</span></footer>
+  </div>
+
+  <div class="zoom-modal" id="zoomModal" aria-hidden="true">
+    <button class="modal-close" id="modalClose" aria-label="إغلاق">×</button>
+    <div class="modal-image-wrap"><img id="modalImage" src="" alt="معاينة الهودي"></div>
+    <div class="modal-caption"><span id="modalColor">BLACK</span><button class="btn btn-light" id="modalChoose">اختار اللون ده ↙</button></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
